@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+storage/
+dist/
+.cloudflare/
+coverage/
+*.log
+*.docx
+TDSC_DSC_MANAGEMENNT_KEY.docx
